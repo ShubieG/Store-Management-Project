@@ -1,0 +1,62 @@
+public class Clothes {
+
+
+//instance variables
+  private double price;
+  private String color;
+  private String material;
+  private String size;
+
+  //no argument constructor
+  public Clothes() {
+    this(0.0, "null", "unknown", "small");
+  }
+
+  //parameterized constuctor
+  public Clothes(double price, String color, String material, String size) {
+    this.price = price;
+    this.color = color;
+    this.material = material;
+    this.size = size;
+  }
+
+  //accessor methods
+  public double getPrice() {
+    return price;
+  }
+
+  public String getColor() {
+    return color;
+  }
+
+  public String getMaterial() {
+    return material;
+  }
+
+  public String getSize() {
+    return size;
+  }
+
+  // mutator methods (setters)
+  public void setPrice(double price) {
+    this.price = price;
+  }
+
+  public void setColor(String color) {
+    this.color = color;
+  }
+
+  public void setMaterial(String material) {
+    this.material = material;
+  }
+
+  public void setSize(String size) {
+    this.size = size;
+  }
+
+  /* Override 
+  toString method */
+  public String toString() {
+  return "Clothes Details:" + "\nPrice: $" + price + "\nColor: " + color + "\nMaterial: " + material + "\nSize: " + size;
+  }
+}

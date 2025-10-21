@@ -1,0 +1,67 @@
+public class Shirt extends Clothes {
+
+  //instance variables 
+  private boolean halfSleeves;
+  private boolean collar;
+  private int buttons;
+
+  //no argument constructor
+  public Shirt() {
+    this(0.0, "null", "unknown", "small", false, false, 0);
+  }
+
+  /* parameterized constructor 
+  a super keyword is also included 
+  this allows me to inherit the methods of the superclass Clothes 
+  */
+  public Shirt(double price, String color, String material, String size, boolean halfSleeves, boolean collar, int buttons) {
+    super(price, color, material, size);
+    this.halfSleeves = halfSleeves;
+    this.collar = collar;
+    this.buttons = buttons;
+  }
+
+  // getters (accessor methods)
+  public boolean getHalfSleeves() {
+    return halfSleeves;
+  }
+
+  public boolean getCollar() {
+    return collar;
+  }
+
+  public int getButtons() {
+    return buttons;
+  }
+
+  // setters (mutator methods)
+  public void setHalfSleeves(boolean halfSleeves) {
+    this.halfSleeves = halfSleeves;
+  }
+
+  public void setCollar(boolean collar) {
+    this.collar = collar;
+  }
+
+  public void setButtons(int buttons) {
+    this.buttons = buttons;
+  }
+
+  public String toString() {
+    String sleeveType;
+      if (halfSleeves) {
+      sleeveType = "Yes";
+    } else {
+      sleeveType = "No";
+    }
+
+  String hasCollar;
+    if (collar) {
+      hasCollar = "Yes";
+    } else {
+      hasCollar = "No";
+    }
+
+  return super.toString() + "\nHalf Sleeves: " + sleeveType + "\nCollar: " + hasCollar + "\nNumber of Buttons: " + buttons;
+  }
+}

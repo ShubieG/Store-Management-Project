@@ -1,0 +1,63 @@
+public class Pants extends Clothes {
+
+  //instance variables
+  private boolean hasPockets;
+  private boolean hasBeltLoops;
+  private int waistSize;
+
+  //no argument constructors
+  public Pants() {
+    this(0.0, "null", "unknown", "small", false, false, 0);
+  }
+
+  //paramterized constructor
+  public Pants(double price, String color, String material, String size, boolean hasPockets, boolean hasBeltLoops, int waistSize) {
+    super(price, color, material, size);
+    this.hasPockets = hasPockets;
+    this.hasBeltLoops = hasBeltLoops;
+    this.waistSize = waistSize;
+  }
+
+  //accessor method 
+  public boolean getHasPockets() {
+    return hasPockets;
+  }
+
+  public boolean getHasBeltLoops() {
+    return hasBeltLoops;
+  }
+
+  public int getWaistSize() {
+    return waistSize;
+  }
+
+  public void setHasPockets(boolean hasPockets) {
+    this.hasPockets = hasPockets;
+  }
+
+  public void setHasBeltLoops(boolean hasBeltLoops) {
+    this.hasBeltLoops = hasBeltLoops;
+  }
+
+  public void setWaistSize(int waistSize) {
+    this.waistSize = waistSize;
+  }
+
+  public String toString() {
+    String pocketsText;
+      if (hasPockets) {
+      pocketsText = "Yes";
+    } else {
+      pocketsText = "No";
+    }
+
+  String beltLoopsText;
+    if (hasBeltLoops) {
+      beltLoopsText = "Yes";
+    } else {
+      beltLoopsText = "No";
+    }
+
+  return super.toString() + "\nHas Pockets: " + pocketsText + "\nHas Belt Loops: " + beltLoopsText + "\nWaist Size: " + waistSize;
+  }
+}
